@@ -1,0 +1,18 @@
+html, body, #root { margin: 0; height: 100%; background: #050205; overflow: hidden; }
+canvas { display: block; touch-action: none; }
+.dedication {
+  position: fixed;
+  inset: auto 0 0;
+  padding: 1.5em 0 max(0.65em, env(safe-area-inset-bottom));
+  pointer-events: none;
+  text-align: center;
+  color: #ffdae9;
+  font: bold clamp(26px, 5vmin, 46px) Georgia, serif;
+  background: linear-gradient(transparent, #100610df 65%);
+  text-shadow: 0 2px 8px #100610;
+  animation: read-phrase 3.4s ease both;
+}
+@keyframes read-phrase {
+  0%, 100% { opacity: 0; }
+  9%, 85% { opacity: 1; }
+}
